@@ -1,0 +1,9 @@
+﻿Setting,Value
+Input,"12-lead ECG, 100 Hz, 10 s, 0.5 Hz high-pass filter; age and sex"
+Model,"1D residual network with group normalization, 320,425 parameters, 9 sigmoid outputs"
+Federation,"3 clients, 40 rounds, one local epoch per round, average weighted by client size"
+Privacy,"Record-level DP-SGD at each client: epsilon 5, delta 1e-5, clipping norm 1, RDP accountant with Poisson sampling"
+Noise multiplier,"PTB-XL 1.345, Chapman 1.816, Ningbo 1.133"
+Optimizer,"SGD with momentum 0.9, expected batch 512, cosine decay; initial rate 1 with DP and 2 without DP, tuned on PTB-XL validation data"
+Proposed method,"Consistency weight 0.5 on class activation maps under 0.05 mV noise; lead dropout and demographics dropout, each with probability 0.3"
+Communication,1.28 MB each way per client and round; 308 MB in total

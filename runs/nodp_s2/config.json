@@ -1,0 +1,25 @@
+{
+ "method": "dpfedavg",
+ "clients": "ptbxl,chapman,ningbo",
+ "eps": 0.0,
+ "rounds": 40,
+ "plan_rounds": 0,
+ "bs": 512,
+ "lr": 2.0,
+ "clip": 1.0,
+ "lam": 0.5,
+ "seed": 2,
+ "mb": 128,
+ "tag": "nodp_s2",
+ "sigma": {
+  "ptbxl": 0,
+  "chapman": 0,
+  "ningbo": 0
+ },
+ "n_train": {
+  "ptbxl": 15245,
+  "chapman": 7162,
+  "ningbo": 24531
+ },
+ "params": 320425
+}

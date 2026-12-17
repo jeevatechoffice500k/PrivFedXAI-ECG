@@ -1,0 +1,25 @@
+﻿Test set,Input,No DP,DP-FedAvg,Proposed
+PTB-XL,12 leads (complete),0.929,0.939,0.932
+PTB-XL,6 leads,0.892,0.897,0.887
+PTB-XL,4 leads,0.913,0.899,0.921
+PTB-XL,3 leads,0.912,0.912,0.918
+PTB-XL,2 leads,0.867,0.838,0.862
+PTB-XL,"12 leads, no age or sex",0.925,0.937,0.928
+Chapman,12 leads (complete),0.922,0.932,0.922
+Chapman,6 leads,0.876,0.864,0.859
+Chapman,4 leads,0.903,0.906,0.903
+Chapman,3 leads,0.902,0.899,0.898
+Chapman,2 leads,0.855,0.833,0.850
+Chapman,"12 leads, no age or sex",0.920,0.926,0.917
+Ningbo,12 leads (complete),0.940,0.953,0.944
+Ningbo,6 leads,0.891,0.899,0.896
+Ningbo,4 leads,0.921,0.927,0.931
+Ningbo,3 leads,0.919,0.926,0.929
+Ningbo,2 leads,0.865,0.844,0.875
+Ningbo,"12 leads, no age or sex",0.927,0.941,0.933
+Georgia (external),12 leads (complete),0.889,0.913,0.898
+Georgia (external),6 leads,0.844,0.847,0.839
+Georgia (external),4 leads,0.864,0.856,0.876
+Georgia (external),3 leads,0.864,0.866,0.868
+Georgia (external),2 leads,0.825,0.795,0.822
+Georgia (external),"12 leads, no age or sex",0.881,0.904,0.890

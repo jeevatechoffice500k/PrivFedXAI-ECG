@@ -1,0 +1,10 @@
+﻿Class,PTB-XL SCP code,CinC 2021 / SNOMED CT code
+Sinus rhythm,SR,NSR (426783006)
+AF or atrial flutter,"AFIB, AFLT","AF (164889003), AFL (164890007)"
+First-degree AV block,1AVB,IAVB (270492004)
+LBBB,CLBBB,"LBBB (164909002), CLBBB (733534002)"
+RBBB,CRBBB,"RBBB (59118001), CRBBB (713427006)"
+Premature atrial beats,PAC,"PAC (284470004), SVPB (63593006)"
+Premature ventricular beats,PVC,"PVC (427172004), VPB (17338001)"
+Sinus bradycardia,SBRAD,SB (426177001)
+Sinus tachycardia,STACH,STach (427084000)

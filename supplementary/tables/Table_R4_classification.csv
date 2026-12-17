@@ -1,0 +1,13 @@
+﻿Test set,Model,AUROC,Macro-F1,Sensitivity,Specificity
+PTB-XL,No DP,0.929,0.513,0.647,0.948
+PTB-XL,DP-FedAvg,0.939,0.579,0.700,0.944
+PTB-XL,Proposed,0.932,0.566,0.681,0.950
+Chapman,No DP,0.922,0.586,0.598,0.974
+Chapman,DP-FedAvg,0.932,0.660,0.678,0.974
+Chapman,Proposed,0.922,0.628,0.653,0.974
+Ningbo,No DP,0.940,0.618,0.652,0.974
+Ningbo,DP-FedAvg,0.953,0.697,0.730,0.973
+Ningbo,Proposed,0.944,0.657,0.711,0.972
+Georgia (external),No DP,0.889,0.523,0.596,0.923
+Georgia (external),DP-FedAvg,0.913,0.590,0.632,0.931
+Georgia (external),Proposed,0.898,0.553,0.598,0.932

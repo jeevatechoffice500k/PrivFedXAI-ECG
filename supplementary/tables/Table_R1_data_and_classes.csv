@@ -1,0 +1,14 @@
+﻿,PTB-XL,Chapman,Ningbo,Georgia
+Role,Client,Client,Client,External test
+Recordings,"21,799","10,246","34,904","2,407"
+Train / validation / test,"15,245 / 2,173 / 4,381","7,162 / 1,015 / 2,069","24,531 / 3,483 / 6,890","0 / 0 / 2,407"
+"Median age, % female","62, 48%","62, 44%","61, 43%","63, 46%"
+Sinus rhythm,"16,748","1,826","6,299",402
+AF or atrial flutter,"1,570","2,225","7,615",179
+First-degree AV block,793,247,893,176
+LBBB,536,205,248,57
+RBBB,541,454,"1,291",135
+Premature atrial beats,398,258,"1,063",158
+Premature ventricular beats,"1,143",294,"1,091",78
+Sinus bradycardia,637,"3,889","12,670",413
+Sinus tachycardia,826,"1,567","5,687",300
